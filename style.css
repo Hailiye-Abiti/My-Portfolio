@@ -190,11 +190,11 @@ h2 {
     transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
 }
 
-/* Mouse'ን ፎቶው ላይ ሲያመጡበት (Hover) የሚኖረው ለውጥ */
+/* Mouse*/
 .hero-image img:hover {
-    transform: translateY(-8px) scale(1.05); /* ትንሽ ወደ ላይ ከፍ ይላል እና ይሰፋል */
-    box-shadow: 0 15px 40px rgba(56, 189, 248, 0.6); /* ሰማያዊው የብርሃን ጥላ (Glow) በደንብ ይደምቃል */
-    border-color: #38bdf8; /* ድንበሩ ሰማያዊው ከለር ላይ ጸንቶ ይቆያል */
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 15px 40px rgba(56, 189, 248, 0.6); 
+    border-color: #38bdf8; 
 }
 
 .hero-content {
@@ -492,13 +492,13 @@ footer {
     box-shadow: 0 4px 15px rgba(56, 189, 248, 0.4);
     border: 1px solid rgba(255, 255, 255, 0.2);
     cursor: pointer;
-    transition: transform 0.3s ease, box-shadow 0.3s ease; /* የማንቀሳቀሻ (Transition) ፍጥነት */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
 }
 
-/* Mouse'ን ሲያመጡበት (Hover) የሚኖረው ለውጥ */
+/* Mouse */
 .initial-logo-badge:hover {
-    transform: translateY(-5px) scale(1.08); /* ትንሽ ወደ ላይ ይወጣል እና ይሰፋል */
-    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.7); /* የብርሃን ጥላው (Shadow) ይደምቃል */
+    transform: translateY(-5px) scale(1.08); 
+    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.7);
 }
 
 .initial-letter {
